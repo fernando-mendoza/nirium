@@ -37,7 +37,7 @@
   "dependencies": {
     "@noble/post-quantum": "^0.8.0",
     "@stellar/mpp": "^0.7.1",
-    "@stellar/stellar-sdk": "^16.0.0",
+    "@stellar/stellar-sdk": "^17.4.0",
     "@x402/fetch": "^2.32.0",
     "@x402/stellar": "^2.32.0",
     "mppx": "^0.6.31",
