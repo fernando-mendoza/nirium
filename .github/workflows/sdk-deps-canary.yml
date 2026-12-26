@@ -8,6 +8,8 @@ name: SDK dependency canary
 on:
   schedule:
     - cron: '23 6 * * 1' # Mondays, 06:23 UTC
+  push:
+    branches: [test/227-broken-range]
   workflow_dispatch:
 permissions:
   contents: read
